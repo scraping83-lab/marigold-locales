@@ -1,0 +1,15 @@
+{
+  "nav.home": "Home",
+  "nav.shop": "Shop",
+  "nav.guides": "Care guides",
+  "nav.support": "Support",
+  "hero.title": "Keep every plant thriving",
+  "hero.subtitle": "Reminders, the shop and care guides in one app.",
+  "hero.cta": "Start your free trial",
+  "care.title": "Care tip",
+  "care.tip": "Water only when the top soil feels dry.",
+  "checkout.title": "Your order",
+  "checkout.shipping": "Shipping",
+  "checkout.total": "Total",
+  "checkout.button": "Place order"
+}

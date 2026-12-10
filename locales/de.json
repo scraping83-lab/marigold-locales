@@ -1,0 +1,15 @@
+{
+  "nav.home": "Startseite",
+  "nav.shop": "Laden",
+  "nav.guides": "Pflegetipps",
+  "nav.support": "Hilfe",
+  "hero.title": "Halte jede Pflanze gesund",
+  "hero.subtitle": "Erinnerungen, Laden und Pflegetipps in einer App.",
+  "hero.cta": "Kostenlos testen",
+  "care.title": "Pflegetipp",
+  "care.tip": "Wasser nur, wenn die oberste Erde trocken ist.",
+  "checkout.title": "Deine Bestellung",
+  "checkout.shipping": "Versand",
+  "checkout.total": "Gesamt",
+  "checkout.button": "Bestellen"
+}

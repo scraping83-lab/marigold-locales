@@ -1,0 +1,15 @@
+{
+  "nav.home": "Accueil",
+  "nav.shop": "Boutique",
+  "nav.guides": "Conseils d'entretien",
+  "nav.support": "Aide",
+  "hero.title": "Vos plantes, en pleine forme",
+  "hero.subtitle": "Rappels, boutique et conseils dans une seule app.",
+  "hero.cta": "Essayer gratuitement",
+  "care.title": "Conseil",
+  "care.tip": "Arrosez seulement quand le sol est sec.",
+  "checkout.title": "Votre commande",
+  "checkout.shipping": "Livraison",
+  "checkout.total": "Montant total",
+  "checkout.button": "Passer la commande"
+}

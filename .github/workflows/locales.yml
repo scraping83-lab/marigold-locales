@@ -1,0 +1,46 @@
+name: Locales
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Build the language preview
+        run: python scripts/build_preview.py
+
+  publish:
+    needs: [build]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python scripts/build_preview.py
+      - name: Publish the preview to the gh-pages branch
+        run: |
+          git switch --orphan gh-pages
+          cp site/index.html index.html
+          touch .nojekyll
+          git add index.html .nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish the language preview"
+          git push --force origin gh-pages
+      - name: Report the publish
+        run: git log --oneline -1

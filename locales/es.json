@@ -1,0 +1,15 @@
+{
+  "nav.home": "Inicio",
+  "nav.shop": "Tienda",
+  "nav.guides": "Consejos de cuidado",
+  "nav.support": "Ayuda",
+  "hero.title": "Tus plantas siempre sanas",
+  "hero.subtitle": "Recordatorios, tienda y consejos en una sola app.",
+  "hero.cta": "Probar gratis",
+  "care.title": "Consejo",
+  "care.tip": "Riega solo con tierra seca.",
+  "checkout.title": "Tu pedido",
+  "checkout.shipping": "Entrega",
+  "checkout.total": "Total a pagar",
+  "checkout.button": "Hacer pedido"
+}
