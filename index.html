@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meadow language preview</title>
+<style>
+  body { font-family: Inter, Arial, sans-serif; background: #EEF3EC; color: #1E2A22; margin: 0; padding: 2rem 1rem; }
+  main { max-width: 60rem; margin: 0 auto; }
+  h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+  .lead { color: #58685C; margin: 0 0 18px; font-size: 14px; }
+  .languages { display: flex; gap: 8px; margin-bottom: 16px; }
+  .languages button { border: 1px solid #C5D2C6; background: #FFFFFF; border-radius: 12px; padding: 8px 14px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; color: #33453A; text-align: left; }
+  .languages button.on { background: #1F6B45; border-color: #1F6B45; color: #FFFFFF; }
+  .languages small { display: block; font-size: 11px; font-weight: 400; margin-top: 2px; }
+  .window { background: #FFFFFF; border: 1px solid #D5DED6; border-radius: 14px; overflow: hidden; box-shadow: 0 8px 24px rgba(30, 42, 34, 0.08); }
+  .bar { display: flex; gap: 6px; padding: 10px 14px; background: #F6F8F6; border-bottom: 1px solid #E3E9E4; }
+  .bar span { width: 10px; height: 10px; border-radius: 50%; background: #CDD8CF; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 18px 28px; border-bottom: 1px solid #EDF1EE; }
+  .brand { font-weight: 700; font-size: 18px; letter-spacing: 0.02em; }
+  .brand::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50% 50% 50% 0; background: #1F6B45; margin-right: 8px; }
+  nav { display: flex; gap: 22px; font-size: 14px; }
+  nav a { color: #33453A; text-decoration: none; }
+  .hero { text-align: center; padding: 46px 28px 34px; }
+  .hero h2 { font-size: 32px; font-weight: 600; margin: 0 0 10px; }
+  .hero p { color: #58685C; margin: 0 0 20px; font-size: 16px; }
+  .hero button { background: #1F6B45; color: #FFFFFF; border: 0; border-radius: 8px; padding: 12px 22px; font: inherit; font-weight: 600; cursor: pointer; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 0 28px 30px; }
+  .card { border: 1px solid #E3E9E4; border-radius: 10px; padding: 18px 20px; }
+  .tip { display: flex; flex-direction: column; justify-content: center; }
+  .card h3 { margin: 0 0 10px; font-size: 15px; }
+  .card p { margin: 0; font-size: 14px; color: #44554A; line-height: 1.5; }
+  .row { display: flex; justify-content: space-between; font-size: 14px; padding: 6px 0; color: #44554A; }
+  .row.total { font-weight: 600; color: #1E2A22; border-top: 1px solid #E3E9E4; margin-top: 6px; padding-top: 10px; }
+  .card button { margin-top: 14px; width: 100%; background: #1E2A22; color: #FFFFFF; border: 0; border-radius: 8px; padding: 10px; font: inherit; font-weight: 600; cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Meadow language preview</h1>
+  <p class="lead">Every label below is read from the files in locales/. Pick a language to see what its users will see.</p>
+  <div class="languages"><button data-lang="en">English<small>14 of 14 translated</small></button><button data-lang="de">Deutsch<small>14 of 14 translated</small></button><button data-lang="fr">Français<small>14 of 14 translated</small></button><button data-lang="es">Español<small>14 of 14 translated</small></button></div>
+  <div class="window">
+    <div class="bar"><span></span><span></span><span></span></div>
+    <header><div class="brand">Meadow</div><nav><a data-key="nav.home">Home</a><a data-key="nav.shop">Shop</a><a data-key="nav.guides">Care guides</a><a data-key="nav.support">Support</a><a data-key="nav.pricing">Pricing</a></nav></header>
+    <section class="hero"><h2 data-key="hero.title"></h2><p data-key="hero.subtitle"></p><button data-key="hero.cta"></button></section>
+    <section class="cards">
+      <div class="card tip"><h3 data-key="care.title"></h3><p data-key="care.tip"></p></div>
+      <div class="card"><h3 data-key="checkout.title"></h3>
+        <div class="row"><span>Monstera deliciosa, 20 cm</span><span>24.00</span></div>
+        <div class="row"><span data-key="checkout.shipping"></span><span>4.50</span></div>
+        <div class="row total"><span data-key="checkout.total"></span><span>28.50</span></div>
+        <button data-key="checkout.button"></button>
+      </div>
+    </section>
+  </div>
+</main>
+<script type="application/json" id="strings">{"en": {"nav.home": "Home", "nav.shop": "Shop", "nav.guides": "Care guides", "nav.support": "Support", "nav.pricing": "Pricing", "hero.title": "Keep every plant thriving", "hero.subtitle": "Reminders, the shop and care guides in one app.", "hero.cta": "Start your free trial", "care.title": "Care tip", "care.tip": "Water only when the top soil feels dry.", "checkout.title": "Your order", "checkout.shipping": "Shipping", "checkout.total": "Total", "checkout.button": "Place order"}, "de": {"nav.home": "Startseite", "nav.shop": "Laden", "nav.guides": "Pflegetipps", "nav.support": "Hilfe", "nav.pricing": "Preise", "hero.title": "Halte jede Pflanze gesund", "hero.subtitle": "Erinnerungen, Laden und Pflegetipps in einer App.", "hero.cta": "Kostenlos testen", "care.title": "Pflegetipp", "care.tip": "Wasser nur, wenn die oberste Erde trocken ist.", "checkout.title": "Deine Bestellung", "checkout.shipping": "Versand", "checkout.total": "Gesamt", "checkout.button": "Bestellen"}, "fr": {"nav.home": "Accueil", "nav.shop": "Boutique", "nav.guides": "Conseils d'entretien", "nav.support": "Aide", "nav.pricing": "Tarifs", "hero.title": "Vos plantes, en pleine forme", "hero.subtitle": "Rappels, boutique et conseils dans une seule app.", "hero.cta": "Essayer gratuitement", "care.title": "Conseil", "care.tip": "Arrosez seulement quand le sol est sec.", "checkout.title": "Votre commande", "checkout.shipping": "Livraison", "checkout.total": "Montant total", "checkout.button": "Passer la commande"}, "es": {"nav.home": "Inicio", "nav.shop": "Tienda", "nav.guides": "Consejos de cuidado", "nav.support": "Ayuda", "nav.pricing": "Precios", "hero.title": "Tus plantas siempre sanas", "hero.subtitle": "Recordatorios, tienda y consejos en una sola app.", "hero.cta": "Probar gratis", "care.title": "Consejo", "care.tip": "Riega solo con tierra seca.", "checkout.title": "Tu pedido", "checkout.shipping": "Entrega", "checkout.total": "Total a pagar", "checkout.button": "Hacer pedido"}}</script>
+<script>
+  var STRINGS = JSON.parse(document.getElementById("strings").textContent);
+  function showLanguage(code) {
+    document.querySelectorAll("[data-key]").forEach(function (el) {
+      el.textContent = STRINGS[code][el.getAttribute("data-key")];
+    });
+    document.querySelectorAll(".languages button").forEach(function (button) {
+      button.classList.toggle("on", button.getAttribute("data-lang") === code);
+    });
+  }
+  document.querySelectorAll(".languages button").forEach(function (button) {
+    button.onclick = function () { showLanguage(button.getAttribute("data-lang")); };
+  });
+  showLanguage("en");
+</script>
+</body>
+</html>
